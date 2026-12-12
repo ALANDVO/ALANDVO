@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [signal console 147](https://github.com/ALANDVO/signal-console-147) — Work in progress: signal-console-147
 - [ai security ops alan vo](https://github.com/ALANDVO/ai-security-ops-alan-vo) — Work in progress: ai-security-ops-alan-vo
 - [ai pair programmer alan vo](https://github.com/ALANDVO/ai-pair-programmer-alan-vo) — Work in progress: ai-pair-programmer-alan-vo
 - [axiom foundry 149](https://github.com/ALANDVO/axiom-foundry-149) — Work in progress: axiom-foundry-149
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [axiom pilot 146](https://github.com/ALANDVO/axiom-pilot-146) — Work in progress: axiom-pilot-146
 - [ai ml platform alan vo](https://github.com/ALANDVO/ai-ml-platform-alan-vo) — Work in progress: ai-ml-platform-alan-vo
 - [vector foundry 145](https://github.com/ALANDVO/vector-foundry-145) — Work in progress: vector-foundry-145
-- [sentinel pilot 146](https://github.com/ALANDVO/sentinel-pilot-146) — Work in progress: sentinel-pilot-146
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
