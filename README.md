@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [sentinel station 146](https://github.com/ALANDVO/sentinel-station-146) — Work in progress: sentinel-station-146
 - [vector pilot alan vo](https://github.com/ALANDVO/vector-pilot-alan-vo) — Work in progress: vector-pilot-alan-vo
 - [sentinel lens 145](https://github.com/ALANDVO/sentinel-lens-145) — Work in progress: sentinel-lens-145
 - [axiom observatory 145](https://github.com/ALANDVO/axiom-observatory-145) — Work in progress: axiom-observatory-145
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal lab 146](https://github.com/ALANDVO/signal-lab-146) — Work in progress: signal-lab-146
 - [tensor observatory alan vo](https://github.com/ALANDVO/tensor-observatory-alan-vo) — Work in progress: tensor-observatory-alan-vo
 - [tensor lab alan vo](https://github.com/ALANDVO/tensor-lab-alan-vo) — Work in progress: tensor-lab-alan-vo
-- [atlas observatory 146](https://github.com/ALANDVO/atlas-observatory-146) — Work in progress: atlas-observatory-146
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
