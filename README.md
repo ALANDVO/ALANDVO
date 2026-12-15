@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [orbit workbench 146](https://github.com/ALANDVO/orbit-workbench-146) — Work in progress: orbit-workbench-146
 - [vector pilot 144 alan vo](https://github.com/ALANDVO/vector-pilot-144-alan-vo) — Work in progress: vector-pilot-144-alan-vo
 - [vector observatory alan vo](https://github.com/ALANDVO/vector-observatory-alan-vo) — Work in progress: vector-observatory-alan-vo
 - [prism forge 144](https://github.com/ALANDVO/prism-forge-144) — Work in progress: prism-forge-144
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [beacon station 144](https://github.com/ALANDVO/beacon-station-144) — Work in progress: beacon-station-144
 - [axiom station 144](https://github.com/ALANDVO/axiom-station-144) — Work in progress: axiom-station-144
 - [vector foundry alan vo](https://github.com/ALANDVO/vector-foundry-alan-vo) — Work in progress: vector-foundry-alan-vo
-- [signal pilot 144](https://github.com/ALANDVO/signal-pilot-144) — Work in progress: signal-pilot-144
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
