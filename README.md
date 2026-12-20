@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [nexus foundry 145](https://github.com/ALANDVO/nexus-foundry-145) — Work in progress: nexus-foundry-145
 - [vector engine alan vo](https://github.com/ALANDVO/vector-engine-alan-vo) — Work in progress: vector-engine-alan-vo
 - [tensor foundry 145](https://github.com/ALANDVO/tensor-foundry-145) — Work in progress: tensor-foundry-145
 - [signal console 147](https://github.com/ALANDVO/signal-console-147) — Work in progress: signal-console-147
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [atlas station 145](https://github.com/ALANDVO/atlas-station-145) — Work in progress: atlas-station-145
 - [ai pair programmer alan vo](https://github.com/ALANDVO/ai-pair-programmer-alan-vo) — Work in progress: ai-pair-programmer-alan-vo
 - [vector console 144](https://github.com/ALANDVO/vector-console-144) — Work in progress: vector-console-144
-- [axiom foundry 149](https://github.com/ALANDVO/axiom-foundry-149) — Work in progress: axiom-foundry-149
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
