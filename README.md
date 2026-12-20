@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [ai security ops alan vo](https://github.com/ALANDVO/ai-security-ops-alan-vo) — Work in progress: ai-security-ops-alan-vo
 - [atlas station 145](https://github.com/ALANDVO/atlas-station-145) — Work in progress: atlas-station-145
 - [ai pair programmer alan vo](https://github.com/ALANDVO/ai-pair-programmer-alan-vo) — Work in progress: ai-pair-programmer-alan-vo
 - [vector console 144](https://github.com/ALANDVO/vector-console-144) — Work in progress: vector-console-144
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector console alan vo](https://github.com/ALANDVO/vector-console-alan-vo) — Work in progress: vector-console-alan-vo
 - [axiom pilot 146](https://github.com/ALANDVO/axiom-pilot-146) — Work in progress: axiom-pilot-146
 - [ai ml platform alan vo](https://github.com/ALANDVO/ai-ml-platform-alan-vo) — Work in progress: ai-ml-platform-alan-vo
-- [vector foundry 145](https://github.com/ALANDVO/vector-foundry-145) — Work in progress: vector-foundry-145
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
