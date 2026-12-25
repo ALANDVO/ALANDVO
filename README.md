@@ -49,6 +49,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [sentinel workbench alan vo](https://github.com/ALANDVO/sentinel-workbench-alan-vo) — Work in progress: sentinel-workbench-alan-vo
 - [sentinel observatory alan vo](https://github.com/ALANDVO/sentinel-observatory-alan-vo) — Work in progress: sentinel-observatory-alan-vo
 - [cobalt observatory 146](https://github.com/ALANDVO/cobalt-observatory-146) — Work in progress: cobalt-observatory-146
 - [prism pilot 147](https://github.com/ALANDVO/prism-pilot-147) — Work in progress: prism-pilot-147
@@ -56,7 +57,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [tensor hub 144](https://github.com/ALANDVO/tensor-hub-144) — Work in progress: tensor-hub-144
 - [sentinel pilot alan vo](https://github.com/ALANDVO/sentinel-pilot-alan-vo) — Work in progress: sentinel-pilot-alan-vo
 - [sentinel lens 144 alan vo](https://github.com/ALANDVO/sentinel-lens-144-alan-vo) — Work in progress: sentinel-lens-144-alan-vo
-- [sentinel hub alan vo](https://github.com/ALANDVO/sentinel-hub-alan-vo) — Work in progress: sentinel-hub-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
