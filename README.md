@@ -49,8 +49,8 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
-- [cobalt observatory 146](https://github.com/ALANDVO/cobalt-observatory-146) — Work in progress: cobalt-observatory-146
 - [sentinel observatory alan vo](https://github.com/ALANDVO/sentinel-observatory-alan-vo) — Work in progress: sentinel-observatory-alan-vo
+- [cobalt observatory 146](https://github.com/ALANDVO/cobalt-observatory-146) — Work in progress: cobalt-observatory-146
 - [prism pilot 147](https://github.com/ALANDVO/prism-pilot-147) — Work in progress: prism-pilot-147
 - [sentinel station alan vo](https://github.com/ALANDVO/sentinel-station-alan-vo) — Work in progress: sentinel-station-alan-vo
 - [tensor hub 144](https://github.com/ALANDVO/tensor-hub-144) — Work in progress: tensor-hub-144
