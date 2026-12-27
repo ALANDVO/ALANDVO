@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [ai pair programmer alan vo](https://github.com/ALANDVO/ai-pair-programmer-alan-vo) — Work in progress: ai-pair-programmer-alan-vo
 - [beacon engine 145](https://github.com/ALANDVO/beacon-engine-145) — Work in progress: beacon-engine-145
 - [vector console 144](https://github.com/ALANDVO/vector-console-144) — Work in progress: vector-console-144
 - [axiom foundry 149](https://github.com/ALANDVO/axiom-foundry-149) — Work in progress: axiom-foundry-149
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector console alan vo](https://github.com/ALANDVO/vector-console-alan-vo) — Work in progress: vector-console-alan-vo
 - [orbit hub 147](https://github.com/ALANDVO/orbit-hub-147) — Work in progress: orbit-hub-147
 - [axiom pilot 146](https://github.com/ALANDVO/axiom-pilot-146) — Work in progress: axiom-pilot-146
-- [lumen console 147](https://github.com/ALANDVO/lumen-console-147) — Work in progress: lumen-console-147
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
