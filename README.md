@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [axiom foundry 149](https://github.com/ALANDVO/axiom-foundry-149) — Work in progress: axiom-foundry-149
 - [axiom foundry 145](https://github.com/ALANDVO/axiom-foundry-145) — Work in progress: axiom-foundry-145
 - [vector console alan vo](https://github.com/ALANDVO/vector-console-alan-vo) — Work in progress: vector-console-alan-vo
 - [orbit hub 147](https://github.com/ALANDVO/orbit-hub-147) — Work in progress: orbit-hub-147
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [lumen console 147](https://github.com/ALANDVO/lumen-console-147) — Work in progress: lumen-console-147
 - [ai ml platform alan vo](https://github.com/ALANDVO/ai-ml-platform-alan-vo) — Work in progress: ai-ml-platform-alan-vo
 - [vector foundry 145](https://github.com/ALANDVO/vector-foundry-145) — Work in progress: vector-foundry-145
-- [sentinel pilot 146](https://github.com/ALANDVO/sentinel-pilot-146) — Work in progress: sentinel-pilot-146
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
