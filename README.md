@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon studio alan vo](https://github.com/ALANDVO/beacon-studio-alan-vo) — Work in progress: beacon-studio-alan-vo
 - [beacon pilot alan vo](https://github.com/ALANDVO/beacon-pilot-alan-vo) — Work in progress: beacon-pilot-alan-vo
 - [beacon observatory alan vo](https://github.com/ALANDVO/beacon-observatory-alan-vo) — Work in progress: beacon-observatory-alan-vo
 - [nexus studio 146](https://github.com/ALANDVO/nexus-studio-146) — Work in progress: nexus-studio-146
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [lumen lens 146](https://github.com/ALANDVO/lumen-lens-146) — Work in progress: lumen-lens-146
 - [atlas station 145](https://github.com/ALANDVO/atlas-station-145) — Work in progress: atlas-station-145
 - [beacon engine alan vo](https://github.com/ALANDVO/beacon-engine-alan-vo) — Work in progress: beacon-engine-alan-vo
-- [axiom workbench alan vo](https://github.com/ALANDVO/axiom-workbench-alan-vo) — Work in progress: axiom-workbench-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
