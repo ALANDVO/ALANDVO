@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [lumen pilot alan vo](https://github.com/ALANDVO/lumen-pilot-alan-vo) — Work in progress: lumen-pilot-alan-vo
 - [lumen observatory alan vo](https://github.com/ALANDVO/lumen-observatory-alan-vo) — Work in progress: lumen-observatory-alan-vo
 - [prism console 145](https://github.com/ALANDVO/prism-console-145) — Work in progress: prism-console-145
 - [lumen console 145](https://github.com/ALANDVO/lumen-console-145) — Work in progress: lumen-console-145
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector workbench 145](https://github.com/ALANDVO/vector-workbench-145) — Work in progress: vector-workbench-145
 - [log anomaly detector alan vo](https://github.com/ALANDVO/log-anomaly-detector-alan-vo) — Work in progress: log-anomaly-detector-alan-vo
 - [log to observability alan vo](https://github.com/ALANDVO/log-to-observability-alan-vo) — Work in progress: log-to-observability-alan-vo
-- [image dataset curator alan vo](https://github.com/ALANDVO/image-dataset-curator-alan-vo) — Work in progress: image-dataset-curator-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
