@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [orbit hub 144 alan vo](https://github.com/ALANDVO/orbit-hub-144-alan-vo) — Work in progress: orbit-hub-144-alan-vo
 - [sentinel workbench 147](https://github.com/ALANDVO/sentinel-workbench-147) — Work in progress: sentinel-workbench-147
 - [orbit forge alan vo](https://github.com/ALANDVO/orbit-forge-alan-vo) — Work in progress: orbit-forge-alan-vo
 - [orbit engine 147](https://github.com/ALANDVO/orbit-engine-147) — Work in progress: orbit-engine-147
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [atlas pilot 146](https://github.com/ALANDVO/atlas-pilot-146) — Work in progress: atlas-pilot-146
 - [nexus workbench alan vo](https://github.com/ALANDVO/nexus-workbench-alan-vo) — Work in progress: nexus-workbench-alan-vo
 - [nexus workbench 145 alan vo](https://github.com/ALANDVO/nexus-workbench-145-alan-vo) — Work in progress: nexus-workbench-145-alan-vo
-- [nexus studio alan vo](https://github.com/ALANDVO/nexus-studio-alan-vo) — Work in progress: nexus-studio-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
