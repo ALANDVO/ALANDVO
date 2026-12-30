@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [orbit studio alan vo](https://github.com/ALANDVO/orbit-studio-alan-vo) — Work in progress: orbit-studio-alan-vo
 - [beacon lab 144](https://github.com/ALANDVO/beacon-lab-144) — Work in progress: beacon-lab-144
 - [orbit station 144 alan vo](https://github.com/ALANDVO/orbit-station-144-alan-vo) — Work in progress: orbit-station-144-alan-vo
 - [orbit observatory alan vo](https://github.com/ALANDVO/orbit-observatory-alan-vo) — Work in progress: orbit-observatory-alan-vo
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [orbit lab alan vo](https://github.com/ALANDVO/orbit-lab-alan-vo) — Work in progress: orbit-lab-alan-vo
 - [atlas foundry 147](https://github.com/ALANDVO/atlas-foundry-147) — Work in progress: atlas-foundry-147
 - [orbit hub 145](https://github.com/ALANDVO/orbit-hub-145) — Work in progress: orbit-hub-145
-- [beacon lens 145](https://github.com/ALANDVO/beacon-lens-145) — Work in progress: beacon-lens-145
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
