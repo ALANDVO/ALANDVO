@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [signal forge 144 alan vo](https://github.com/ALANDVO/signal-forge-144-alan-vo) — Work in progress: signal-forge-144-alan-vo
 - [signal console 144 alan vo](https://github.com/ALANDVO/signal-console-144-alan-vo) — Work in progress: signal-console-144-alan-vo
 - [vector console 145](https://github.com/ALANDVO/vector-console-145) — Work in progress: vector-console-145
 - [sentinel workbench alan vo](https://github.com/ALANDVO/sentinel-workbench-alan-vo) — Work in progress: sentinel-workbench-alan-vo
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [prism pilot 147](https://github.com/ALANDVO/prism-pilot-147) — Work in progress: prism-pilot-147
 - [sentinel station alan vo](https://github.com/ALANDVO/sentinel-station-alan-vo) — Work in progress: sentinel-station-alan-vo
 - [tensor hub 144](https://github.com/ALANDVO/tensor-hub-144) — Work in progress: tensor-hub-144
-- [sentinel pilot alan vo](https://github.com/ALANDVO/sentinel-pilot-alan-vo) — Work in progress: sentinel-pilot-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
