@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [tensor lens 145](https://github.com/ALANDVO/tensor-lens-145) — Work in progress: tensor-lens-145
 - [orbit lab 144](https://github.com/ALANDVO/orbit-lab-144) — Work in progress: orbit-lab-144
 - [support intent observatory alan vo](https://github.com/ALANDVO/support-intent-observatory-alan-vo) — Work in progress: support-intent-observatory-alan-vo
 - [signal studio alan vo](https://github.com/ALANDVO/signal-studio-alan-vo) — Work in progress: signal-studio-alan-vo
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [signal lens alan vo](https://github.com/ALANDVO/signal-lens-alan-vo) — Work in progress: signal-lens-alan-vo
 - [signal lens 145 alan vo](https://github.com/ALANDVO/signal-lens-145-alan-vo) — Work in progress: signal-lens-145-alan-vo
 - [prism workbench alan vo](https://github.com/ALANDVO/prism-workbench-alan-vo) — Work in progress: prism-workbench-alan-vo
-- [prism foundry 145](https://github.com/ALANDVO/prism-foundry-145) — Work in progress: prism-foundry-145
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
