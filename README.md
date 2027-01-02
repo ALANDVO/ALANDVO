@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [lumen workbench 147](https://github.com/ALANDVO/lumen-workbench-147) — Work in progress: lumen-workbench-147
 - [atlas studio 145](https://github.com/ALANDVO/atlas-studio-145) — Work in progress: atlas-studio-145
 - [axiom observatory 146](https://github.com/ALANDVO/axiom-observatory-146) — Work in progress: axiom-observatory-146
 - [ai cloud manager alan vo](https://github.com/ALANDVO/ai-cloud-manager-alan-vo) — Work in progress: ai-cloud-manager-alan-vo
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector lab 144](https://github.com/ALANDVO/vector-lab-144) — Work in progress: vector-lab-144
 - [sentinel studio 146](https://github.com/ALANDVO/sentinel-studio-146) — Work in progress: sentinel-studio-146
 - [orbit studio 145](https://github.com/ALANDVO/orbit-studio-145) — Work in progress: orbit-studio-145
-- [ai data pipeline alan vo](https://github.com/ALANDVO/ai-data-pipeline-alan-vo) — Work in progress: ai-data-pipeline-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
