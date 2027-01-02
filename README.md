@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [beacon observatory 146](https://github.com/ALANDVO/beacon-observatory-146) — Work in progress: beacon-observatory-146
 - [nexus observatory 144](https://github.com/ALANDVO/nexus-observatory-144) — Work in progress: nexus-observatory-144
 - [ai factory alan vo](https://github.com/ALANDVO/ai-factory-alan-vo) — Work in progress: ai-factory-alan-vo
 - [lumen workbench 147](https://github.com/ALANDVO/lumen-workbench-147) — Work in progress: lumen-workbench-147
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [axiom observatory 146](https://github.com/ALANDVO/axiom-observatory-146) — Work in progress: axiom-observatory-146
 - [ai cloud manager alan vo](https://github.com/ALANDVO/ai-cloud-manager-alan-vo) — Work in progress: ai-cloud-manager-alan-vo
 - [ai devops tower alan vo](https://github.com/ALANDVO/ai-devops-tower-alan-vo) — Work in progress: ai-devops-tower-alan-vo
-- [vector lab 144](https://github.com/ALANDVO/vector-lab-144) — Work in progress: vector-lab-144
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
