@@ -53,6 +53,7 @@ Fixes and improvements I’ve submitted to open-source projects.
 ## Public projects
 
 <!-- portfolio-projects:start -->
+- [ai ml platform alan vo](https://github.com/ALANDVO/ai-ml-platform-alan-vo) — Work in progress: ai-ml-platform-alan-vo
 - [vector foundry 145](https://github.com/ALANDVO/vector-foundry-145) — Work in progress: vector-foundry-145
 - [axiom workbench 145](https://github.com/ALANDVO/axiom-workbench-145) — Work in progress: axiom-workbench-145
 - [sentinel pilot 146](https://github.com/ALANDVO/sentinel-pilot-146) — Work in progress: sentinel-pilot-146
@@ -60,7 +61,6 @@ Fixes and improvements I’ve submitted to open-source projects.
 - [vector pilot alan vo](https://github.com/ALANDVO/vector-pilot-alan-vo) — Work in progress: vector-pilot-alan-vo
 - [sentinel lens 145](https://github.com/ALANDVO/sentinel-lens-145) — Work in progress: sentinel-lens-145
 - [axiom observatory 145](https://github.com/ALANDVO/axiom-observatory-145) — Work in progress: axiom-observatory-145
-- [threat intel analyzer alan vo](https://github.com/ALANDVO/threat-intel-analyzer-alan-vo) — Work in progress: threat-intel-analyzer-alan-vo
 <!-- portfolio-projects:end -->
 
 ## What to evaluate
